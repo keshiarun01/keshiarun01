@@ -53,14 +53,8 @@ I am a results-driven Data Engineer with over 3 years of experience building ETL
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-## 📊 GitHub Stats & Hobby
-
-<!-- Replace YOUR_GITHUB_USERNAME below with your actual GitHub handle -->
-![Keshika's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
 
 * 🏅 **Certifications:** Microsoft Certified: Fabric Data Engineer Associate · Databricks GenAI (Development, Evaluation & Governance, Deployment & Monitoring) · Google Data Analytics · Tableau Certified · AWS Introduction to Generative AI
 * 📬 Reach me at: [keshikaarunkumar01@gmail.com](mailto:keshikaarunkumar01@gmail.com)
-* 💼 LinkedIn: [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
+* 💼 LinkedIn: [linkedin.com/in/YOUR_LINKEDIN]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/keshika-arunkumar-page/))
 * 📂 Based in Boston, MA
